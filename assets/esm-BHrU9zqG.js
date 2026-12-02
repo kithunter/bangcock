@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./web-DogU6Jvs.js","./dist-C7MhinNY.js"])))=>i.map(i=>d[i]);
+import{t as e}from"./preload-helper-BaNbYf_w.js";import{o as t}from"./dist-C7MhinNY.js";var n=t(`Preferences`,{web:()=>e(()=>import(`./web-DogU6Jvs.js`).then(e=>new e.PreferencesWeb),__vite__mapDeps([0,1]),import.meta.url)});export{n as Preferences};

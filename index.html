@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#2b1608" />
+    <link rel="icon" type="image/webp" href="assets/roosters/n01.webp" />
+    <title>Bangcock — ศึกบางไก่ชน</title>
+    <meta name="description" content="เกมไก่ชน ถูไก่ให้หมุนแรง เลือกกลยุทธ์ ลุย วน สวน แล้วปล่อยไก่ลงสนาม! เล่นฟรีบนมือถือ" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://bangcock.playxkit.com/" />
+    <meta property="og:title" content="Bangcock — ศึกบางไก่ชน" />
+    <meta property="og:description" content="เกมไก่ชน ถูไก่ให้หมุนแรง เลือกกลยุทธ์ ลุย วน สวน แล้วปล่อยไก่ลงสนาม! เล่นฟรีบนมือถือ" />
+    <meta property="og:image" content="https://bangcock.playxkit.com/og.jpg?v=2" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="th_TH" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://bangcock.playxkit.com/og.jpg?v=2" />
+    <!-- the app's opening picture (spec 2026-11-16-mobile-app-design §8; from the WeMade deck's last slide): only in the app, till the game is drawn -->
+    <style>#boot-splash{display:none}html.app #boot-splash{z-index:99999;background:#2a1a0e url(assets/app/splash.webp) 50%/cover no-repeat;transition:opacity .35s;display:block;position:fixed;inset:0}</style>
+    <!-- Cloudflare Web Analytics, ours rather than added by Cloudflare as served (that changed the page under the app's update check; public/_headers): the live site only -->
+    <script>if (location.hostname === 'bangcock.playxkit.com') { var b = document.createElement('script'); b.defer = true; b.src = 'https://static.cloudflareinsights.com/beacon.min.js'; b.setAttribute('data-cf-beacon', '{"token": "160922d7cac84878846c401a520478c7"}'); document.head.appendChild(b); }</script>
+    <script type="module" crossorigin src="./assets/main-edSC8C0Z.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/polyfill-DerHCySj.js">
+    <link rel="modulepreload" crossorigin href="./assets/preload-helper-BaNbYf_w.js">
+    <link rel="modulepreload" crossorigin href="./assets/grain-hgJMwkZ0.js">
+    <link rel="modulepreload" crossorigin href="./assets/sim-9Qww6l6A.js">
+    <link rel="modulepreload" crossorigin href="./assets/data-1Y-HOOvz.js">
+    <link rel="modulepreload" crossorigin href="./assets/navarr-BDu957nl.js">
+    <link rel="modulepreload" crossorigin href="./assets/crowd-B6VCFABq.js">
+    <link rel="modulepreload" crossorigin href="./assets/folk-draw-BVXKK27E.js">
+    <link rel="modulepreload" crossorigin href="./assets/towns-DhgUGD3j.js">
+    <link rel="modulepreload" crossorigin href="./assets/crowd-sprites-DjpVUkR_.js">
+    <link rel="modulepreload" crossorigin href="./assets/auth-C0oVuaDN.js">
+    <link rel="modulepreload" crossorigin href="./assets/qr-54tFYqiC.js">
+    <link rel="modulepreload" crossorigin href="./assets/dist-C7MhinNY.js">
+    <link rel="modulepreload" crossorigin href="./assets/pvp-DK6zqzZu.js">
+    <link rel="stylesheet" crossorigin href="./assets/navarr-BHpuFtPq.css">
+    <link rel="stylesheet" crossorigin href="./assets/main-BwIq9yQ8.css">
+  </head>
+  <body>
+    <div id="boot-splash"></div>
+    <script>
+      // in the app: show the picture, and let the system splash (the icon) go once it's loaded (src/native/shell.ts hideSplash takes it away)
+      (function () {
+        var C = window.Capacitor;
+        if (!C || !C.isNativePlatform || !C.isNativePlatform()) return;
+        document.documentElement.classList.add('app');
+        var i = new Image();
+        i.onload = i.onerror = function () { try { C.nativePromise('SplashScreen', 'hide', {}); } catch (e) {} };
+        i.src = 'assets/app/splash.webp';
+      })();
+    </script>
+    <div id="stage">
+      <canvas id="game"></canvas>
+      <div id="ui"></div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./web-0LqYy9An.js","./dist-C7MhinNY.js"])))=>i.map(i=>d[i]);
+import{t as e}from"./preload-helper-BaNbYf_w.js";import{o as t}from"./dist-C7MhinNY.js";var n=t(`Browser`,{web:()=>e(()=>import(`./web-0LqYy9An.js`).then(e=>new e.BrowserWeb),__vite__mapDeps([0,1]),import.meta.url)});export{n as Browser};
